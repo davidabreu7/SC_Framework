@@ -10,9 +10,9 @@ scope: project
 
 # Integration Configuration
 mcp-integration:
-  servers: []  # No MCP servers required for basic commands
-  personas: []  # No persona activation required
-  wave-enabled: false
+  servers: [sequential, context7]  # Sequential for complex analysis, Context7 for framework patterns
+  personas: [architect, security, performance, java-ultimate-expert]  # Auto-activated based on analysis focus
+  wave-enabled: true
 ---
 
 # /sc:analyze - Code Analysis and Quality Assessment
@@ -62,6 +62,18 @@ Execute systematic code analysis across quality, security, performance, and arch
 ```
 /sc:analyze src/security --focus security --depth deep --format report
 # Deep security analysis of specific directory
+```
+
+### Java Project Analysis
+```
+/sc:analyze src/main/java --focus architecture --depth deep
+# Java expert analyzes Clean Architecture and DDD implementation
+# Context7 integration for Spring Boot architectural patterns
+
+/sc:analyze --focus quality --format report
+# Comprehensive Java code quality analysis with SOLID principles
+# Performance and security assessment with expert recommendations
+```
 # Generates detailed HTML report with vulnerability assessment
 ```
 

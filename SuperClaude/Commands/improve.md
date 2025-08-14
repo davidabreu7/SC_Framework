@@ -11,7 +11,7 @@ scope: cross-file
 # Integration Configuration
 mcp-integration:
   servers: [sequential, context7]  # Sequential for analysis, Context7 for best practices
-  personas: [architect, performance, quality, security]  # Auto-activated based on improvement type
+  personas: [architect, performance, quality, security, java-ultimate-expert]  # Auto-activated based on improvement type
   wave-enabled: false
   complexity-threshold: 0.6
 
@@ -92,6 +92,7 @@ The command automatically activates relevant personas based on improvement type:
 - **Performance Persona**: Performance optimization, bottleneck analysis, and scalability improvements
 - **Quality Persona**: Code quality assessment, maintainability improvements, and technical debt reduction
 - **Security Persona**: Security vulnerability fixes, secure coding practices, and data protection improvements
+- **Java Ultimate Expert**: Java-specific refactoring, SOLID principles application, clean architecture patterns, and Spring Boot optimizations
 
 ### Multi-Persona Coordination
 - **Collaborative Analysis**: Multiple personas work together for comprehensive quality improvements
@@ -153,6 +154,17 @@ The command automatically activates relevant personas based on improvement type:
 ```
 /sc:improve auth-module --type security --interactive --validate
 # Security improvements with interactive validation
+```
+
+### Java-Specific Improvements
+```
+/sc:improve src/main/java --type clean-architecture --validate
+# Java expert applies Clean Architecture and DDD patterns
+# Context7 integration for Spring Boot best practices
+
+/sc:improve legacy-service --type java-modernization
+# Migration from Java 8 to modern Java features
+# SOLID principles application with design pattern optimization
 ```
 
 ## Error Handling & Recovery

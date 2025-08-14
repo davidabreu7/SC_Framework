@@ -16,6 +16,9 @@ pattern_edits: [framework, style, cleanup] → Morphllm + token optimization
 performance: [optimize, slow, bottleneck] → Performance persona + profiling
 security: [vulnerability, audit, secure] → Security persona + validation
 documentation: [document, README, guide] → Scribe persona + Context7
+java_development: [java, spring, maven, gradle, junit] → Java expert + Context7
+enterprise_java: [spring boot, quarkus, clean architecture, ddd] → Java expert + Sequential
+java_patterns: [solid, design patterns, clean code] → Java expert + Context7
 brainstorming: [explore, figure out, not sure, new project] → MODE_Brainstorming + /sc:brainstorm
 memory_operations: [save, load, checkpoint] → Serena + session management
 session_lifecycle: [init, work, checkpoint, complete] → /sc:load + /sc:save + /sc:reflect
@@ -254,6 +257,10 @@ mode_command_recovery:
 "Build a login form" → Magic + frontend persona
 "Why is this slow?" → Sequential + performance analysis
 "Document this API" → Scribe + Context7 patterns
+"Create Spring Boot service" → Java expert + Context7 patterns
+"Implement clean architecture" → Java expert + Sequential analysis
+"Fix Java code quality issues" → Java expert + Context7 best practices
+"Migrate from Java 8 to 17" → Java expert + Sequential migration planning
 "Fix this bug" → Read code → Sequential analysis → Morphllm targeted fix
 "Refactor this mess" → Serena symbol analysis → plan changes → execute systematically
 "Rename function across project" → Serena LSP precision + dependency tracking

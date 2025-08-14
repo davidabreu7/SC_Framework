@@ -10,8 +10,8 @@ scope: project
 
 # Integration Configuration
 mcp-integration:
-  servers: [playwright]  # Playwright MCP for build validation
-  personas: [devops-engineer]  # DevOps engineer persona for builds
+  servers: [playwright, context7]  # Context7 for framework patterns, Playwright for validation
+  personas: [devops-engineer, java-ultimate-expert]  # Auto-activated based on project type
   wave-enabled: true
 ---
 
@@ -66,6 +66,17 @@ Execute comprehensive build workflows that compile, bundle, and package projects
 /sc:build frontend --type prod --clean --optimize --verbose
 # Clean production build of frontend module with optimizations
 # Displays detailed build progress and generates optimized artifacts
+```
+
+### Java Project Examples
+```
+/sc:build --type prod --clean
+# Maven/Gradle build with Java ultimate expert activation
+# Handles Spring Boot applications, dependency resolution, testing
+
+/sc:build api-service --optimize
+# Build specific Java module with optimization
+# Context7 integration for framework-specific best practices
 ```
 
 ## Error Handling

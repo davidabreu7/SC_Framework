@@ -16,7 +16,7 @@ An intelligent framework that transforms Claude Code into a comprehensive develo
 
 SuperClaude V4 represents a complete evolution of the development framework, now featuring:
 - 🛠️ **21 specialized commands** for comprehensive development workflows
-- 🤖 **13 specialized agents** with domain expertise and intelligent routing
+- 🤖 **14 specialized agents** with domain expertise and intelligent routing
 - 🧠 **4 Behavioral Modes** for different types of work (Brainstorming, Introspection, Task Management, Token Efficiency)
 - 🔧 **6 MCP servers** including the powerful new Morphllm and Serena agents
 - 💾 **Session Lifecycle** with persistent context via /sc:load and /sc:save
@@ -30,7 +30,7 @@ This is a complete rethink of how AI-assisted development should work - more int
 ✅ **What's New in V4:**
 - Complete architecture redesign with behavioral modes
 - Session persistence with intelligent context management
-- 13 specialized agents replacing the old persona system
+- 14 specialized agents replacing the old persona system
 - Advanced MCP integration with Morphllm and Serena
 - Hooks system for extensibility (now implemented!)
 - SuperClaude-Lite for resource-constrained environments
@@ -59,7 +59,7 @@ Enhanced command suite for comprehensive development workflows:
 **Workflow**: `/sc:task`, `/sc:spawn`, `/sc:workflow`, `/sc:select-tool`  
 **Others**: `/sc:document`, `/sc:git`, `/sc:estimate`, `/sc:index`
 
-### 13 Specialized Agents 🤖
+### 14 Specialized Agents 🤖
 AI specialists with deep domain expertise and intelligent coordination:
 - 🏗️ **architect** - System design and architecture
 - 🎨 **frontend** - UI/UX and modern frontend development
@@ -68,6 +68,7 @@ AI specialists with deep domain expertise and intelligent coordination:
 - 🛡️ **security** - Security assessment and vulnerability analysis
 - ✍️ **scribe** - Technical documentation and writing
 - ⚡ **performance** - Optimization and performance engineering
+- ☕ **java-ultimate-expert** - Enterprise Java development, Spring Boot, Clean Architecture, and DDD
 - 🧪 **qa** - Quality assurance and testing strategies
 - 📊 **data** - Data analysis and processing
 - 🤖 **devops** - Infrastructure and deployment automation
@@ -262,7 +263,7 @@ SuperClaude install --profile developer
 SuperClaude V4 transforms Claude Code through intelligent architecture:
 
 1. **Behavioral Modes** - Adaptive behavior based on context and task requirements
-2. **Agent Coordination** - 13 specialized agents with intelligent routing and collaboration
+2. **Agent Coordination** - 14 specialized agents with intelligent routing and collaboration
 3. **Session Lifecycle** - Persistent context with /sc:load and /sc:save commands
 4. **MCP Integration** - 6 powerful servers for extended capabilities
 5. **Hooks System** - Extensible architecture for customization and monitoring
@@ -304,7 +305,7 @@ Comprehensive V4 guides and documentation:
 - 📚 [**V4 User Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/superclaude-user-guide.md) - Complete V4 overview and getting started
 - 🛠️ [**Commands Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/commands-guide.md) - All 21 commands with V4 enhancements
 - 🧠 [**Behavioral Modes Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/behavioral-modes-guide.md) - Understanding the 4 behavioral modes
-- 🤖 [**Agent System Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/agent-system-guide.md) - Working with 13 specialized agents
+- 🤖 [**Agent System Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/agent-system-guide.md) - Working with 14 specialized agents
 - 💾 [**Session Lifecycle Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/session-lifecycle-guide.md) - /sc:load and /sc:save workflows
 - 🎣 [**Hooks System Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/hooks-guide.md) - Extending and customizing V4
 - 🏳️ [**Flags Guide**](https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/Docs/flags-guide.md) - V4 command flags and behavioral controls
@@ -330,7 +331,7 @@ SuperClaude/
 ├── SuperClaude/                # V4 Framework files  
 │   ├── Core/                   # Behavioral mode documentation
 │   ├── Commands/               # 21 specialized command definitions
-│   ├── Agents/                 # 13 agent specifications
+│   ├── Agents/                 # 14 agent specifications
 │   ├── Modes/                  # 4 behavioral mode configurations
 │   ├── MCP/                    # 6 MCP server integrations
 │   ├── Hooks/                  # Extensible hooks system
@@ -355,7 +356,7 @@ V4 represents a fundamental evolution in AI-assisted development frameworks.
 ## FAQ 🙋
 
 **Q: What's new in V4 compared to V3?**  
-A: Complete architecture overhaul with behavioral modes, session lifecycle, 13 agents, 6 MCP servers, and hooks system.
+A: Complete architecture overhaul with behavioral modes, session lifecycle, 14 agents, 6 MCP servers, and hooks system.
 
 **Q: Is the hooks system back?**  
 A: Yes! Completely redesigned and implemented with extensible architecture.

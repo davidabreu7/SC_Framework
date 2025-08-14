@@ -11,7 +11,7 @@ scope: cross-file
 # Integration Configuration
 mcp-integration:
   servers: [context7, sequential, magic, playwright]  # Enhanced capabilities for implementation
-  personas: [architect, frontend, backend, security, qa-specialist]  # Auto-activated based on context
+  personas: [architect, frontend, backend, security, qa-specialist, java-ultimate-expert]  # Auto-activated based on context
   wave-enabled: false
   complexity-threshold: 0.5
 
@@ -99,6 +99,7 @@ The command automatically activates relevant personas based on detected context:
 - **Frontend Persona**: UI components, React/Vue/Angular development, client-side logic, and user experience
 - **Backend Persona**: APIs, services, database integration, server-side logic, and data processing
 - **Security Persona**: Authentication, authorization, data protection, input validation, and security best practices
+- **Java Ultimate Expert**: Enterprise Java development, Spring Boot applications, clean architecture, DDD, and modern Java practices
 
 ### Multi-Persona Coordination
 - **Collaborative Analysis**: Multiple personas work together for full-stack implementations
